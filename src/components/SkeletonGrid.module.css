@@ -1,0 +1,33 @@
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+}
+
+.poster {
+  aspect-ratio: 2/3;
+  width: 100%;
+}
+
+.info {
+  padding: 14px 16px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.skLine {
+  height: 12px;
+  border-radius: 6px;
+  width: 100%;
+}
+
+.short { width: 40%; height: 10px; }
+.medium { width: 70%; }
